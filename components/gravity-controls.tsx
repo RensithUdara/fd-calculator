@@ -124,9 +124,8 @@ export default function GravityControls({
                 key={mode.id}
                 onClick={() => onGravityModeChange(mode.id)}
                 variant={currentMode === mode.id ? "default" : "outline"}
-                className={`h-auto p-3 flex flex-col items-center gap-2 text-xs ${
-                  currentMode === mode.id ? mode.color : ""
-                }`}
+                className={`h-auto p-3 flex flex-col items-center gap-2 text-xs ${currentMode === mode.id ? mode.color : ""
+                  }`}
               >
                 {mode.icon}
                 <span className="font-medium">{mode.name}</span>
